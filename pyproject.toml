@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "luminaudit"
+version = "0.1.0"
+description = "Website crawler and technical SEO audit tool: find broken links, redirect chains and loops, duplicate titles and orphan pages. Free Python CLI, works in CI."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["seo-audit", "crawler", "broken-links", "technical-seo", "site-audit", "ci", "broken-link-checker", "python", "cli"]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/PRATKIG/luminaudit"
+
+[project.scripts]
+luminaudit = "luminaudit.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
